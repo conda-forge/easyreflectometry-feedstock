@@ -1,6 +1,6 @@
 context:
   name: easyreflectometry
-  version: "1.8.0"
+  version: "2.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/easyreflectometry-${{ version }}.tar.gz
-  sha256: a7bdda2ac40fa9d1b52b103e7debedca6a431eb2d37d940430350b994502267c
+  sha256: 126759cdf3aee2e67218c6fabf1f5cbb51e0cf93d31903d55f947e966d294985
 
 build:
   number: 0
